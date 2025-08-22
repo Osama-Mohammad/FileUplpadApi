@@ -1,0 +1,48 @@
+{
+	"info": {
+		"_postman_id": "2c089157-a2dc-4115-935f-40342369a7ce",
+		"name": "FileUploadApi",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "39617583"
+	},
+	"item": [
+		{
+			"name": "Upload",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Accept",
+						"value": "application/json",
+						"type": "text"
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "file",
+							"type": "file",
+							"src": "/C:/Users/iTECH/Pictures/Roblox/RobloxScreenShot20240704_173818996.png"
+						}
+					]
+				},
+				"url": {
+					"raw": "{{host}}file/upload",
+					"host": [
+						"{{host}}file"
+					],
+					"path": [
+						"upload"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
